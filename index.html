@@ -64,7 +64,7 @@
         /* Text above the button */
         .process-title {
             color: #ffffff;
-            font-size: 18px;
+            font-size: 16px;
             font-weight: bold;
             margin-bottom: 12px;
             text-transform: uppercase;
@@ -72,29 +72,35 @@
             text-align: center;
         }
 
-        /* Full-width Single CONTINUE Button */
+        /* Large Blue CONTINUE Button linked to index.html */
         .btn-continue {
             width: 100%;
-            max-width: 320px;
-            padding: 14px 20px;
-            font-size: 16px;
-            font-weight: bold;
+            max-width: 420px;
+            padding: 16px 24px;
+            font-size: 18px;
+            font-weight: 800;
             text-transform: uppercase;
-            border: 2px solid #00d2ff;
-            border-radius: 25px;
+            letter-spacing: 1px;
+            border: 2px solid #3b82f6;
+            border-radius: 16px;
             cursor: pointer;
             text-decoration: none;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3);
-            background-color: rgba(0, 210, 255, 0.15);
-            color: #00d2ff;
+            transition: all 0.25s ease;
+            box-shadow: 0 6px 22px rgba(37, 99, 235, 0.5);
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: #ffffff;
             text-align: center;
             display: block;
         }
 
         .btn-continue:hover {
-            background-color: #00d2ff;
-            color: #000;
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 8px 26px rgba(59, 130, 246, 0.65);
+        }
+
+        .btn-continue:active {
+            transform: scale(0.98);
         }
     </style>
 </head>
@@ -103,13 +109,13 @@
     <div class="welcome-screen">
         <!-- Main Image -->
         <div class="image-wrapper">
-            <img src="1000092479_2.jpg" alt="MIR FREE REWARDS" class="bg-image">
+            <img src="https://i.ibb.co/hxZxnzYt/1796302167173.jpg" alt="1796302167173" class="bg-image">
         </div>
 
-        <!-- Raised Bottom Bar with Text and Single Button -->
+        <!-- Bottom Bar with Blue CONTINUE Button -->
         <div class="button-container">
             <div class="process-title">Continue To Process</div>
-            <a href="login.html" class="btn-continue">CONTINUE</a>
+            <a href="index.html" class="btn-continue">CONTINUE</a>
         </div>
     </div>
 
